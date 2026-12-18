@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-17 12:17 UTC_
+_Última actualización: 2026-12-18 11:55 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá](https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
-  - En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.
-- **[Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo](https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
-  - El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.
-- **[Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía "a dos velocidades"](https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?
-- **["Nos despedimos de ella porque pensábamos que se moría": la bebé española salvada gracias a unos diminutos pulmones de una donante](https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
-  - Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.
-- **[Por qué los momentos de soledad son una oportunidad para mejorar nuestra salud mental](https://www.bbc.com/mundo/articles/c9e85j325p74o?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
-  - Los "influencers de la soledad" celebran el tiempo que pasas a solas con tus pensamientos. La ciencia sugiere que podrían tener razón, si adoptas la mentalidad adecuada.
+- **[Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos](https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss)** · *2026-12-18*
+  - En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.
+- **[¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?](https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss)** · *2026-12-18*
+  - Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.
+- **[Qué es el Tercer Comando Puro, la banda "narcopentecostal" que usa la bandera de Israel como insignia y gana fuerza en Brasil](https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
+  - Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.
+- **[Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos](https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss)** · *2026-12-18*
+  - Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.
+- **[Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla](https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss)** · *2026-12-18*
+  - Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia.
 
 ## El País — Internacional
 
-- **[El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad](https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html)** · *2026-12-17*
-  - La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”
+- **[La cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD](https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html)** · *2026-12-18*
+  - Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945
 - **[Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor](https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html)** · *2026-12-17*
   - La Cámara de Representantes votará este jueves para intentar anular la decisión
-- **[La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres](https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html)** · *2026-12-16*
-  - El bloqueo se mantiene por el veto de Londres a la emiratí Nusseibeh, muy polémica por el papel de su país en Sudán, y el bloqueo de Washington y Moscú a la costarricense Grynspan
+- **[Documentos del FBI y el contenido de entrevistas clave: los secretos que todavía esconden los papeles de Epstein](https://elpais.com/us/2026-12-18/documentos-del-fbi-y-el-contenido-de-entrevistas-clave-los-secretos-que-todavia-esconden-los-papeles-de-epstein.html)** · *2026-12-18*
+  - Unas 200.000 páginas sobre el caso del pederasta continúan censuradas o permanecen clasificadas. Trump intentó sin éxito vetar una nueva ley que exige la divulgación de los documentos
 - **[Xi y Trump, de tú a tú](https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html)** · *2026-12-16*
   - Los mandatarios de las dos grandes potencias del mundo, más preocupados por si mismos que por las salvaguardas de la inteligencia artificial
 - **[El G-20 trumpista en Mar-a-Lago: horrendo retrato de una época](https://elpais.com/internacional/2026-12-16/el-g-20-trumpista-en-mar-a-lago-horrendo-retrato-de-una-epoca.html)** · *2026-12-16*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Where Spain’s new government will hold – and where it will fracture](https://theconversation.com/where-spains-new-government-will-hold-and-where-it-will-fracture-280208)** · *2026-12-17*
-  - How Vox and the PP have governed together at the regional level seven will inform the policies and durability of the central government.
-- **[History in the new curriculum – more diversity but no requirement to teach about women](https://theconversation.com/history-in-the-new-curriculum-more-diversity-but-no-requirement-to-teach-about-women-298530)** · *2026-12-17*
-  - If women are not integrated into the statutory elements they once again risk being written out.
-- **[How to build a perfect sturdy gingerbread house – according to an architect](https://theconversation.com/how-to-build-a-perfect-sturdy-gingerbread-house-according-to-an-architect-299122)** · *2026-12-17*
-  - Before baking, decide whether your design relies on load-bearing walls or a structural frame.
-- **[The ten best albums of 2026 – according to music experts](https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618)** · *2026-12-17*
-  - From Paul McCartney to Godflesh, the best albums of 2026 our picks for this year span diverse genres and tastes.
-- **[Labelling AI-generated content is our best defence against disinformation. Here’s why](https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725)** · *2026-12-17*
-  - A researcher who helped define the EU’s AI watermarking rulebook argues why telling people what was created or altered by a machine supports democratic resilience against manipulation.
+- **[The ten best films of 2026, from The Odyssey to La Bola Negra](https://theconversation.com/the-ten-best-films-of-2026-from-the-odyssey-to-la-bola-negra-299314)** · *2026-12-18*
+  - Cinema in 2026 was an encouraging year for horror and films about nostalgia, memory and grief.
+- **[Dune’s vision of engineering the climate is a relic from the 1960s – when humans thought they were still in control](https://theconversation.com/dunes-vision-of-engineering-the-climate-is-a-relic-from-the-1960s-when-humans-thought-they-were-still-in-control-299341)** · *2026-12-18*
+  - The later Dune novels imagine a planet deliberately transformed by humans, and the social upheaval of living through a fast-changing climate.
+- **[The OSCE helped end the cold war – now it can’t even agree who should run it in 2027](https://theconversation.com/the-osce-helped-end-the-cold-war-now-it-cant-even-agree-who-should-run-it-in-2027-298398)** · *2026-12-18*
+  - At a time of rising tension the failure to agree on which country will run the OSCE is a very bad sign.
+- **[The antisemitism royal commission needed to answer 6 key questions. Did it?](https://theconversation.com/the-antisemitism-royal-commission-needed-to-answer-6-key-questions-did-it-298348)** · *2026-12-18*
+  - The Royal Commission into Antisemitism and Social Cohesion needed to tackle uncomfortable issues. So how did it fare? Unevenly.
+- **[The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key](https://theconversation.com/the-success-of-the-antisemitism-royal-commission-wont-be-how-many-recommendations-are-accepted-these-3-messages-are-key-296249)** · *2026-12-18*
+  - Across three volumes and more than 1,000 pages, Commissioner Virginia Bell makes 74 recommendations, but the real tests lie ahead.
 
 ## Nueva Sociedad
 
