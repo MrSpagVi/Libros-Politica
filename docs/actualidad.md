@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-30 13:36 UTC_
+_Última actualización: 2026-12-31 13:50 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,29 +17,29 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Cómo América Latina vuelve a dividirse por EE.UU. y Cuba](https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss)** · *2026-12-30*
-  - El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.
-- **[Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina](https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss)** · *2026-12-30*
-  - Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.
-- **[Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional](https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss)** · *2026-12-29*
-  - Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban…
-- **["La muerte es para todos, pero no para morir de esa manera": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño](https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss)** · *2026-12-30*
-  - La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.
-- **[6 teorías sobre "Puedes verlo todo", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026](https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss)** · *2026-12-30*
-  - El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.
+- **[Qué aprendí sobre "la emoción más incomprendida" al analizar 26.000 cosas de las que se arrepienten las personas](https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss)** · *2026-12-31*
+  - Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”. Por…
+- **[Por qué Corea del Sur pasó de ser un país "exportador de bebés" a cerrar el año sin autorizar ninguna adopción internacional](https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss)** · *2026-12-31*
+  - La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras.
+- **["No estamos dispuestos a rendirnos y arrodillarnos ante el imperio": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba](https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss)** · *2026-12-30*
+  - En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana.
+- **[Cómo funciona la química que da color a los fuegos artificiales](https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss)** · *2026-12-31*
+  - Los fuegos artificiales obtienen sus colores, formas y sonidos mediante reacciones cuidadosamente sincronizadas. A pesar del cariño que les tenemos, es posible que estos espectáculos no iluminen nuestros cielos para siempre.
+- **[Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses](https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss)** · *2026-12-31*
+  - Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.
 
 ## El País — Internacional
 
-- **[Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba](https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html)** · *2026-12-30*
-  - En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo
-- **[La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra](https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html)** · *2026-12-30*
-  - La norma que los demócratas han asegurado buscar implementar una vez tomen el control de ambas cámaras del Capitolio este domingo, limita el poder presidencial para enviar tropas al extranjero
-- **[El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos](https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html)** · *2026-12-29*
-  - Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos
+- **[La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos](https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html)** · *2026-12-31*
+  - El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país
+- **[Cuba, un ejército con armas soviéticas y envejecidas frente al de Estados Unidos, el gran coloso militar](https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html)** · *2026-12-31*
+  - El presupuesto militar de La Habana apenas daría para comprar un caza de última generación de EE UU frente a las centenares de miles de millones que dedica Washington a su Ejército
+- **[Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”](https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html)** · *2026-12-31*
+  - EL PAÍS entrevistó a una decena de cubanos, de varias generaciones y en varias ciudades, para entender los matices y criterios sobre el reciente ataque orquestado por Trump
+- **[Cuba, un pueblo en lucha por sobrevivir](https://elpais.com/internacional/2026-12-31/cuba-un-pueblo-en-lucha-por-sobrevivir.html)** · *2026-12-31*
+  - La batalla más cruenta que tienen que afrontar a diario los cubanos es otra bien distinta y no tiene nada que ver con un invasor extranjero pero sí mucho con la supervivencia
 - **[Trump necesita una victoria; el régimen cubano, sobrevivir](https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html)** · *2026-12-30*
   - El ataque de Trump pretende destrabar un año de negociaciones con el régimen cubano
-- **[Cuba y la ley del más fuerte](https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html)** · *2026-12-28*
-  - El bombardeo de Washington solo puede caracterizarse como una violación de la soberanía cubana sin justificación jurídica
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[From praise-singers to hypemen: how Nigeria turned flattery into a business](https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799)** · *2026-12-30*
-  - Nigeria’s hypemen are heirs to the praise-singers. The difference? Now anyone with cash can buy the praise.
-- **[Can a bellbird really kill a gum tree? Amazingly, the answer is yes (with some help)](https://theconversation.com/can-a-bellbird-really-kill-a-gum-tree-amazingly-the-answer-is-yes-with-some-help-291463)** · *2026-12-29*
-  - The problem starts with what bellbirds like to eat.
-- **[A century ago, Keynes was fascinated by ancient currencies. But he never published](https://theconversation.com/a-century-ago-keynes-was-fascinated-by-ancient-currencies-but-he-never-published-287582)** · *2026-12-29*
-  - The economist regarded his fascination with ancient currencies a guilty pleasure when he should be working on more contemporary issues.
-- **[What will you read on the beach this summer? 6 expert readers share their book piles](https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821)** · *2026-12-29*
-  - Beach reading can be anything you want it to be – from the Brontës to poetry, science fiction and crime to buzzy literary fiction. Our expert readers run the gamut.
-- **[Is AI good for our mental health or making it worse?](https://theconversation.com/is-ai-good-for-our-mental-health-or-making-it-worse-292233)** · *2026-12-29*
-  - Many of us are turning to AI if we’re lonely or for our mental health. But there are risks as well as rewards.
+- **[Why some people think a Brazilian made the first powered flight instead of the Wright brothers](https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620)** · *2026-12-31*
+  - Did Alberto Santos-Dumont make the first powered aeroplane flight?
+- **[How some animals use a natural ‘antifreeze’ to survive the bitter cold](https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883)** · *2026-12-31*
+  - Certain species harbour proteins that guard against the biological damage caused by sub zero conditions.
+- **[Ten books experts think will get you reading in 2027](https://theconversation.com/ten-books-experts-think-will-get-you-reading-in-2027-297082)** · *2026-12-31*
+  - From short stories to inventive science fiction, there’s something for everyone on this list.
+- **[How creators build fantasy worlds that feel as real as our own](https://theconversation.com/how-creators-build-fantasy-worlds-that-feel-as-real-as-our-own-296591)** · *2026-12-30*
+  - Author J.R.R. Tolkien described fantasy storytelling as the most ‘potent’ form of art, as it makes us look differently at our own world.
+- **[Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist](https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827)** · *2026-12-30*
+  - They’re an increasingly common part of Australia’s active transport system. But with fewer laws and regulations, it’s important to follow key rules and etiquette.
 
 ## Nueva Sociedad
 
